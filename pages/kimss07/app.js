@@ -290,7 +290,7 @@ setState(result, "done", "");
 
 
 
-const cards = targets.slice(0, 100).map((row) => {
+const cards = targets.slice(0, 30).map((row) => {
 
 const stationName = pickFirstValue(row, FIELD_MAP.nameKeys, "대여소 정보 없음");
 
