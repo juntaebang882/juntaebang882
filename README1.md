@@ -38,20 +38,39 @@
 
 | 받아 간 사람 아이디 | PR 링크 |
 |---|---|
-| (동료 GitHub 아이디) | (PR URL) |
+| 030-4aud | [(PR URL)](https://kimss07.github.io/web-final/pages/030-4aud/index.html) |
+| chob334-cpu | [(PR URL)](https://kimss07.github.io/web-final/pages/chob334-cpu/index.html) |
+| 2651017 | [(PR URL)](https://kimss07.github.io/web-final/pages/2651017/index.html) |
+| 03hyunseok04-crypto | [(PR URL)](https://kimss07.github.io/web-final/pages/03hyunseok04-crypto/index.html) |
+| ktw6678 | [(PR URL)](https://kimss07.github.io/web-final/pages/ktw6678/index.html) |
+| 030-4aud | [(PR URL)](https://kimss07.github.io/web-final/pages/030-4aud/index.html) |
 
 받은 PR(인바운드: 내 사이트 메뉴에 단 동료 페이지)
 
 | 보낸 사람 아이디 | 페이지 이름 | PR 링크 |
 |---|---|---|
-| (동료 GitHub 아이디) | (동료 페이지 이름) | (PR URL) |
+| 030-4aud | [(PR URL)](https://kimss07.github.io/web-final/pages/030-4aud/index.html) |
+| chob334-cpu | [(PR URL)](https://kimss07.github.io/web-final/pages/chob334-cpu/index.html) |
+| 2651017 | [(PR URL)](https://kimss07.github.io/web-final/pages/2651017/index.html) |
+| 03hyunseok04-crypto | [(PR URL)](https://kimss07.github.io/web-final/pages/03hyunseok04-crypto/index.html) |
+| ktw6678 | [(PR URL)](https://kimss07.github.io/web-final/pages/ktw6678/index.html) |
+| 030-4aud | [(PR URL)](https://kimss07.github.io/web-final/pages/030-4aud/index.html) |
 
 ## 첫 사용자 의견과 고친 것
 - 받은 의견 3줄 :
-  1. (첫 사용자 피드백 1)
-  2. (첫 사용자 피드백 2)
-  3. (첫 사용자 피드백 3)
-- 고친 것 1개 : (피드백을 반영해 수정한 내용 1가지)
+  1. 영화 검색 후 정렬(평점 내림차순 등)과 찜(하트) 버튼, 찜 개수 표시가 한 화면에 모여 있어 쓰기 편하다.
+  2. 공영자전거 페이지에서 화면에 보이는 대여소 개수가 적게 느껴져 전체 목록을 한 번에 더 많이 보고 싶다.
+  3. 검색창에서 Enter를 누르거나 찜 모두 지우기를 눌렀을 때 결과가 바로 갱신되는지 확인하기 쉽다.
+- 고친 것 1개 : 공영자전거 목록 렌더링에서 30개까지만 자르던 `slice(0, 30)` 제한을 없애고 `numOfRows`를 늘려 더 많은 대여소가 화면에 표시되도록 수정함
 
 ## 생성형 AI 사용 내역 (없으면 "없음")
-- 2026-12, web-final 저장소·GitHub Pages 설정, 기획서(`plan/index.html`) 및 `README.md` 초안 작성, 공공데이터포털 공영자전거 API 연동 방향 정리, 초안 검토 후 프로젝트 내용에 맞게 수정 반영, `README.md` 및 `plan/index.html`
+- `web-final` 저장소 구조와 파일 역할(`index.html`, `board.js`, `board.css`, `pages/kimss07/app.js`, `config.js` 등)을 파악하고 작업 순서를 잡는 데 도움을 받음
+- GitHub Pages 배포 흐름을 이해하고 수정 사항이 실제 사이트에 반영되는 과정을 확인하는 데 도움을 받음
+- 기획서(`plan/index.html`)와 `README.md` 작성 시 필요한 항목 구성과 설명 문구 초안을 잡는 데 도움을 받음
+- 영화 보드(`index.html`)에 검색창(`Enter` 입력 시 조회), 정렬 선택 상자, 편수·찜 개수 표시, 찜 모두 지우기 버튼 구조를 배치하는 데 도움을 받음
+- 영화 보드(`board.js`, `board.css`)에서 평점 내림차순 정렬, 평점 0일 때 "평점 없음" 처리, 카드 내 평점 배지와 하트(`♥`/`♡`) 찜 토글, 상세 페이지(`detail.html?id=`) 이동과 하트 버튼 클릭 분리 코드를 작성하는 데 도움을 받음
+- 공공데이터포털 공영자전거 API(`pages/kimss07/app.js`) 연동 시 응답 JSON에서 행 배열을 추출하고 대여소명·위치·현황(`bcyclTpkctNocs` 등) 필드를 연결하는 데 도움을 받음
+- 공영자전거 목록이 화면에 적게 뜨는 원인을 짚어 보고 `targets.slice(0, 30)` 제한과 `numOfRows` 설정을 점검해 전체 목록 출력과 검색 필터 동작을 다듬는 데 도움을 받음
+- 동료 저장소(`03hyunseok04-crypto/web-final` 등)에 내 플러스원 폴더(`pages/kimss07/`)를 올릴 때 직접 푸시/업로드 제한으로 막히는 경우 Fork와 Pull Request(`PR`) 절차 및 `config.js` 메뉴 연결 방식을 정리하는 데 도움을 받음
+- VS Code에서 커밋·푸시 후 커밋 옆에 뜨는 GitHub Actions 실패(`×`) 표시의 의미와 확인 방법을 알아보고, `README.md`의 첫 사용자 피드백·수정 내역 문구 초안을 잡는 데 도움을 받음
+- AI가 제안한 코드와 문구를 그대로 쓰지 않고 직접 실행·검토하면서 프로젝트 구조와 과제 기준에 맞게 수정해 반영함 (`README.md`, `plan/index.html`, `index.html`, `board.js`, `board.css`, `pages/kimss07/app.js`)
