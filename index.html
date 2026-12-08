@@ -8,44 +8,34 @@
   <link rel="stylesheet" href="board.css">
 </head>
 <body>
+  <!-- 공용 헤더: common.js가 서비스 이름과 메뉴를 채웁니다(이름은 config.js) -->
   <header id="site-header"></header>
 
   <main>
-    <div class="board-head">
-      <div>
-        <h1>현재 상영 영화</h1>
-        <p class="board-sub">실시간 목록 조회, 검색, 평점 내림차순 정렬, 찜 관리를 할 수 있습니다.</p>
-      </div>
-      <div class="liked-summary">
-        <span>찜한 영화: <strong id="liked-count">0</strong>편</span>
-        <button type="button" id="clear-liked-btn" class="btn-secondary">찜 모두 지우기</button>
-      </div>
+    <h1>지금 상영 중</h1>
+
+    <div class="toolbar">
+      <label for="q">검색</label>
+      <input id="q" type="search" placeholder="영화 제목 검색 후 Enter">
+
+      <label for="sort">정렬</label>
+      <select id="sort">
+        <option value="rating-desc">평점 내림차순</option>
+        <option value="popular">인기순</option>
+        <option value="title">제목순</option>
+      </select>
+
+      <p><span id="count">0편</span>, 찜 <span id="likeCount">0</span>편</p>
+      <button id="clearLikes" type="button">찜 모두 지우기</button>
     </div>
 
-    <section class="controls" aria-label="영화 검색 및 정렬">
-      <form id="search-form" class="search-form">
-        <label for="search-input" class="sr-only">영화 검색</label>
-        <input id="search-input" type="search" placeholder="영화 제목으로 검색..." autocomplete="off">
-        <button type="submit" class="btn-primary">검색</button>
-        <button type="button" id="reset-btn" class="btn-secondary">초기화</button>
-      </form>
-
-      <div class="sort-box">
-        <label for="sort-select">정렬</label>
-        <select id="sort-select">
-          <option value="rating-desc">평점 내림차순</option>
-          <option value="default">기본 순서</option>
-          <option value="title-asc">제목 가나다순</option>
-        </select>
-      </div>
-    </section>
-
-    <section id="board-status-anchor"></section>
-    <section id="movie-board" class="movie-grid" aria-label="영화 목록"></section>
+    <section id="board" class="board"></section>
   </main>
 
+  <!-- 공용 푸터: common.js가 TMDB 고지를 채웁니다. 이 페이지에 다른 자료를 쓰면 그 출처를 이 안에 한 줄 더 씁니다 -->
   <footer id="site-footer"></footer>
 
+  <!-- 순서: 설정 ⇒ 키(keys.js의 키가 비면 샘플 모드) ⇒ 샘플 ⇒ 공용 도구 ⇒ 이 페이지 -->
   <script src="config.js"></script>
   <script src="keys.js"></script>
   <script src="sample.js"></script>
