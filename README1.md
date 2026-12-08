@@ -49,12 +49,12 @@
 
 | 보낸 사람 아이디 | 페이지 이름 | PR 링크 |
 |---|---|---|
-| 030-4aud | [(PR URL)](https://kimss07.github.io/web-final/pages/030-4aud/index.html) |
-| chob334-cpu | [(PR URL)](https://kimss07.github.io/web-final/pages/chob334-cpu/index.html) |
-| 2651017 | [(PR URL)](https://kimss07.github.io/web-final/pages/2651017/index.html) |
-| 03hyunseok04-crypto | [(PR URL)](https://kimss07.github.io/web-final/pages/03hyunseok04-crypto/index.html) |
-| ktw6678 | [(PR URL)](https://kimss07.github.io/web-final/pages/ktw6678/index.html) |
-| 030-4aud | [(PR URL)](https://kimss07.github.io/web-final/pages/030-4aud/index.html) |
+| 030-4aud | SNS 인증 | [(PR URL)](https://kimss07.github.io/web-final/pages/030-4aud/index.html) |
+| chob334-cpu | 자리요 | [(PR URL)](https://kimss07.github.io/web-final/pages/chob334-cpu/index.html) |
+| 2651017 | 영화 OST-테마곡 아카이브 | [(PR URL)](https://kimss07.github.io/web-final/pages/2651017/index.html) |
+| 03hyunseok04-crypto | 일석이조 | [(PR URL)](https://kimss07.github.io/web-final/pages/03hyunseok04-crypto/index.html) |
+| ktw6678 | 스파이더맨 시네마 보드 | [(PR URL)](https://kimss07.github.io/web-final/pages/ktw6678/index.html) |
+| 030-4aud |  | [(PR URL)](https://kimss07.github.io/web-final/pages/030-4aud/index.html) |
 
 ## 첫 사용자 의견과 고친 것
 - 받은 의견 3줄 :
